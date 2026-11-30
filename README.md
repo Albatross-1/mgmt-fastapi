@@ -1,5 +1,7 @@
 # Albatross 관리 API
 
+> 신규 설치와 개발은 [통합 저장소 `albatross-mgmt`](https://github.com/Albatross-1/albatross-mgmt)에서 진행합니다. 이 저장소에서는 통합 이전 소스와 릴리스를 확인할 수 있습니다.
+
 Albatross 관리 화면에 AWS 리소스, Prometheus 지표, Ansible 배포·점검과 장애 복구 기록을 제공하는 FastAPI 서버입니다.
 
 관리 화면까지 띄우려면 [팀원용 VMware 가이드](https://github.com/Albatross-1/mgmt-docker/blob/main/TEAM-VMWARE.md)를 따라 하세요. API만 확인하려면 아래 명령으로 시작하세요.
